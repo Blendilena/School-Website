@@ -1,0 +1,82 @@
+h2 {
+    font-size: 25px;
+    line-height: 1.6;
+    text-align: center;
+
+}
+
+p {
+    font-size: 15px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+main > div {
+    padding: 20px;
+    background-color: #E2E9E1;
+    border-radius: 5px;
+    font-size: 15px;
+    text-align: left;
+}
+
+
+main > div > a {
+    color: #244B43;
+    font-size: 20;
+}
+
+main > div > a:hover {
+    color: #694316;
+}
+
+main div > a:focus {
+    background-color: #D6A45E;
+}
+
+#container1 {
+    background-color: #E2E9E1;
+    color: #292D2A;
+    grid-area:area1;
+}
+
+#container2 {
+    background-color: #E2E9E1;
+    color: #292D2A;
+    grid-area:area2;
+}
+
+#container3 {
+    background-color: #E2E9E1;
+    color: #292D2A;
+    grid-area:area3;
+}
+
+#container4 {
+    background-color: #E2E9E1;
+    color: #292D2A;
+    grid-area:area4;
+}
+
+main {
+    display: grid;
+    grid-template-areas:
+        "area1" 
+        "area2"
+        "area3" 
+        "area4";
+        grid-template-columns: auto;
+        grid-template-rows: auto;
+        grid-gap: 20px;
+        padding: 20px;
+}
+
+
+@media only screen and (min-width: 768px) {
+    main {
+        grid-template-areas:
+            "area1 area2"
+            "area3 area4";
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto auto;
+    }
+}
