@@ -1,0 +1,2 @@
+The website is uploaded to github.
+Link: https://github.com/Blendilena/School-Website.git
