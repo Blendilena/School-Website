@@ -22,7 +22,7 @@ main > div {
 
 main > div > a {
     color: #244B43;
-    font-size: 20;
+    font-size: 20px;
 }
 
 main > div > a:hover {
